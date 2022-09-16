@@ -136,3 +136,10 @@ Alle Änderungen an den Lackierungen im Spiel werden zuerst nur 'lokal' innerhal
 
 ### Reset
 Verwirft alle Änderungen, die noch nicht gespeichert wurden und lädt die Spiel-Lackierungen neu.
+
+## Konfiguration
+### TSW3LM.json
+Das Programm nutzt eine Konfigurationsdatei **TSW3LM.json**, in der alle Benutzerinstellungen wie die Pfade zum Spiel- und Bibliotheksordner gespeichert werden. Diese Datei kann mit jedem Textbearbeitungsprogramm geöffnet und bearbeitet werden, um so weitere Funktionen (Mehr Lackierungen oder Benachrichtigungen bei Veröffentlichung von Entwicklungsversionen mit neuen Funktionen, die getestet werden müssen) zu aktivieren.
+
+### LiveryInfo.json
+Weil das Format der Speicherstände in TSW3 geändert wurde, wird die Datei **LiveryInfo.json** dafür genutzt, Informationen zu Namen und Modell der einzelnen Lackierungen zu speichern. Diese Datei darf niemals manuell verändert werden, da dann Fehlfunktionen vom Tool sowie dem Spiel nicht ausgeschlossen werden können.
