@@ -1,9 +1,9 @@
 # English
-**To use command line options, you Shift+Right click on some empty space in the explorer window of the folder where TSW2LM.exe is, select either "Open Command Prompt here" or "Open Powershell here" and type in:**
-`.\TSW2LM.exe ` **followed by the options**
+**To use command line options, you Shift+Right click on some empty space in the explorer window of the folder where TSW3LM.exe is, select either `Open Command Prompt here` or `Open Powershell here` and type in:**
+`.\TSW3LM.exe ` **followed by the options**
 
 Example in Powershell:
-`PS C:\...\TSW2LM_v0.5.0> .\TSW2LM.exe -maxGameLiveries 30`
+`PS C:\...\TSW3LM_v0.1.0> .\TSW3LM.exe -maxGameLiveries 300`
 
 Here is an overview of all available command line options
 
@@ -27,12 +27,12 @@ These are used for me to test new, undocumented, experimental features which may
 ## -maxGameLiveries <count>
 Change the number of in-game liveries the tool supports.
 
-From testing it became obvious, that 255 seems to be a hard limit in-game, so <count> can range from 30 to 255, anything else will revert the count to 30 (the default value)
+Any numer lower than 300 will reset the number of liveries to 300 (the default value).
 
 # German
-**Um diese Optionen zu nutzen, auf einen leeren Bereich im Explorer-Fenster des Ordners, in dem sich die TSW2LM.exe befindet mit der rechten Maustaste bei gedrückter Umschalt/Shift-Taste klicken. Im Kontextmenü "Eingabeaufforderung/Powershell hier öffnen" auswählen. In dem Fenster ".\TSW2LM.exe" gefolgt von den Optionen eingeben und Enter drücken**
+**Um diese Optionen zu nutzen, auf einen leeren Bereich im Explorer-Fenster des Ordners, in dem sich die TSW3LM.exe befindet mit der rechten Maustaste bei gedrückter Umschalt/Shift-Taste klicken. Im Kontextmenü `Eingabeaufforderung/Powershell hier öffnen` auswählen. In dem Fenster `.\TSW3LM.exe` gefolgt von den Optionen eingeben und Enter drücken**
 
-Beispiel in der Powershell: `PS C:\...\TSW2LM_v0.5.0> .\TSW2LM.exe -maxGameLiveries 30`
+Beispiel in der Powershell: `PS C:\...\TSW3LM_v0.1.0> .\TSW3LM.exe -maxGameLiveries 300`
 
 Eine Übersicht über alle verfügbaren Optionen:
 
@@ -56,4 +56,4 @@ Entwicklungsversionen helfen mir, neue, nicht dokumentierte, ungetestete Funktio
 ## -maxGameLiveries <ANZAHL>
 Verändert die Anzahl an Lackierungen, die das Tool verwaltet.
 
-Aus Tests ergab sich, dass das Spiel maximal 255 Lackierungen zulässt, folglich liegt ANZAHL im Bereich von 30 bis 255, andere Werte setzen die Anzahl auf 30 zurück
+Wird eine Zahl angegeben, die geringer ist als 300, so wird die Anzahl auf 300 (den Standardwert) zurückgesetzt.
